@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <title>Paper Catch</title>
+  <defs>
+    <radialGradient id="water" cx="50%" cy="42%" r="60%">
+      <stop offset="0" stop-color="#3ba6b1"/>
+      <stop offset=".75" stop-color="#23808d"/>
+      <stop offset="1" stop-color="#17616c"/>
+    </radialGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff8a4a"/>
+      <stop offset=".55" stop-color="#f0642f"/>
+      <stop offset="1" stop-color="#c9401c"/>
+    </linearGradient>
+    <linearGradient id="white" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".6" stop-color="#f6f0e4"/>
+      <stop offset="1" stop-color="#ddd3c1"/>
+    </linearGradient>
+  </defs>
+  <!-- Le bassin : disque turquoise cerclé de crème -->
+  <circle cx="50" cy="50" r="46.5" fill="url(#water)" stroke="#f4ecdc" stroke-width="3"/>
+  <!-- Queues : celle du poisson rouge en haut, celle du poisson blanc en bas -->
+  <path d="M50 17C44 12 38 7.5 31 8.5C35 11 36 13 36 15.5C33 17 31 19.5 30 23.5C38 22.5 45 20.5 50 17Z" fill="url(#red)"/>
+  <path d="M50 83C56 88 62 92.5 69 91.5C65 89 64 87 64 84.5C67 83 69 80.5 70 76.5C62 77.5 55 79.5 50 83Z" fill="url(#white)"/>
+  <!-- Les deux poissons, tête-bêche, en yin et yang -->
+  <path d="M50 16A34 34 0 0 0 50 84A17 17 0 0 0 50 50A17 17 0 0 1 50 16Z" fill="url(#red)"/>
+  <path d="M50 16A34 34 0 0 1 50 84A17 17 0 0 0 50 50A17 17 0 0 1 50 16Z" fill="url(#white)"/>
+  <path d="M50 84A17 17 0 0 0 50 50A17 17 0 0 1 50 16" fill="none" stroke="#7a2a12" stroke-opacity=".25" stroke-width=".8"/>
+  <!-- Nageoires -->
+  <path d="M66 72C71 72 75 75 77 79C72 79 68 77 65.5 75Z" fill="#e85a28" fill-opacity=".9"/>
+  <path d="M34 28C29 28 25 25 23 21C28 21 32 23 34.5 25Z" fill="#efe7d8"/>
+  <!-- Yeux : blanc pour le poisson rouge, tache rouge (tancho) pour le poisson blanc -->
+  <circle cx="56" cy="71" r="3.6" fill="#fffaf0"/>
+  <circle cx="56.8" cy="71.4" r="1.9" fill="#1b1410"/>
+  <circle cx="45" cy="30" r="4.2" fill="#d8341f"/>
+  <circle cx="44.3" cy="29.6" r="1.8" fill="#1b1410"/>
+</svg>
